@@ -11,6 +11,5 @@ def main():
     f2.calc_sal()
     f2.analisar_sal()
 
-
 if __name__ == "__main__":
     main()
